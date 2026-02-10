@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SymptoBot AI 🤖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Taloot.css">
+</head>
+<body class="dark">
+
+<div class="app">
+  <header>
+    <h1>🤖 SymptoBot</h1>
+    <button id="toggleMode">🌙</button>
+  </header>
+
+  <!-- Chat container -->
+  <div id="chat" class="chat"></div>
+
+  <!-- Confidence bar -->
+  <div class="confidence">
+    <div id="confidenceBar"></div>
+  </div>
+
+  <!-- Input area -->
+  <div class="input-area">
+    <button onclick="startVoice()">🎤</button>
+    <input id="userInput" placeholder="Describe your symptoms..." />
+    <button onclick="sendMessage()">➤</button>
+  </div>
+
+</div>
+
+<!-- Link JavaScript -->
+<script src="Taloot.js"></script>
+</body>
+</html>
